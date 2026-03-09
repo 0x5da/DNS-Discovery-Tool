@@ -1,0 +1,13 @@
+*.o
+*.a
+*.so
+*.exe
+dns-recon
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+.env
+vendor/
+results/
